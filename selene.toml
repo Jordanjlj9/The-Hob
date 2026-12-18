@@ -1,0 +1,5 @@
+std = "roblox"
+
+[lints]
+# Luau type annotations / string interpolation are fine.
+shadowing = "allow"

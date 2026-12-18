@@ -1,0 +1,16 @@
+# Rojo / Studio build output
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock
+sourcemap.json
+roblox.d.luau
+globalTypes.d.luau
+/build/
+
+# Blender autosaves (the .blend files themselves ARE committed)
+*.blend1
+*.blend2
+
+.DS_Store
